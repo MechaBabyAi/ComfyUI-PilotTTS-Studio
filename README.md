@@ -1,6 +1,6 @@
 # ComfyUI-PilotTTS-Studio
 
-自包含 ComfyUI 扩展：代码在 `runtime/`，模型在 `Comfy_Models/pilottts/`（自动识别，无需手填路径）。
+自包含 ComfyUI 扩展：代码在 `runtime/`，模型放入 `Comfy_Models/pilottts/`
 
 ## 目录结构
 
@@ -88,5 +88,5 @@ ComfyUI Python 环境需已安装：`torch`, `torchaudio`, `transformers`, `onnx
 
 ## 首次部署说明
 
-- 模型目录通过目录联接指向原 Studio `model_assets`（不占双倍磁盘）。若要物理复制，把 `model_assets` 内容拷到 `Comfy_Models/pilottts/` 即可。
+- 模型拷到 `Comfy_Models/pilottts/` 即可。
 - 新增音色：把参考 wav 放入 `runtime/voices/`，重启 ComfyUI 或刷新节点后下拉会出现。
