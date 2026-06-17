@@ -1,0 +1,16 @@
+torch
+torchaudio
+transformers
+onnxruntime-gpu
+hyperpyyaml
+wetext
+inflect
+conformer
+lightning
+pyworld
+x-transformers
+pypinyin
+pyarrow
+soundfile
+PyYAML
+numpy

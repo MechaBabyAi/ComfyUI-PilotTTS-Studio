@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+Thumbs.db
+*.log
+
+# 模型权重不纳入仓库，请放到 ComfyUI models_dir/pilottts/
+*.pt
+*.onnx
+*.safetensors
+*.ckpt
+*.bin
